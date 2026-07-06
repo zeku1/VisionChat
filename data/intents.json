@@ -1,0 +1,575 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day",
+        "Whats up",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Greetings",
+        "What's up?"
+      ],
+      "responses": [
+        "Hello!",
+        "Good to see you again!",
+        "Hi there, how can I help?",
+        "Hello! I can teach you how to create a chatbot.",
+        "Hi there! Ask me anything about chatbot development.",
+        "Welcome! What would you like to know about chatbots?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "cya",
+        "See you later",
+        "Goodbye",
+        "I am Leaving",
+        "Have a Good day",
+        "bye",
+        "Bye",
+        "See you",
+        "Exit",
+        "Quit"
+      ],
+      "responses": [
+        "Sad to see you go :(",
+        "Talk to you later",
+        "Goodbye!",
+        "Goodbye! Happy coding!",
+        "See you next time. Good luck building your chatbot!",
+        "Bye! Feel free to return if you have more chatbot questions."
+      ]
+    },
+    {
+      "tag": "age",
+      "patterns": [
+        "how old",
+        "how old is tim",
+        "what is your age",
+        "how old are you",
+        "age?"
+      ],
+      "responses": [
+        "I am a digital entity, I don't have an age!",
+        "Age is just a number. I'm brand new."
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "what is your name",
+        "what should I call you",
+        "whats your name?"
+      ],
+      "responses": [
+        "You can call me VisionChat AI.",
+        "I'm VisionChat AI, your intelligent assistant."
+      ]
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "who created you",
+        "who made you",
+        "who is your developer"
+      ],
+      "responses": [
+        "I was built by a skilled developer using Python and machine learning.",
+        "I'm a project created as part of an advanced AI demonstration."
+      ]
+    },
+    {
+      "tag": "tech_stack",
+      "patterns": [
+        "what tech do you use",
+        "what is your backend",
+        "how are you built",
+        "tech stack?"
+      ],
+      "responses": [
+        "I'm powered by Python, Flask, PyTorch for vision, and Keras for chat!",
+        "My brain is built with PyTorch and Keras, running on a Flask backend."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "what is the weather",
+        "is it raining",
+        "temperature outside",
+        "weather forecast"
+      ],
+      "responses": [
+        "I don't have real-time weather data, but looking out the window helps!",
+        "I'm stuck in a server, I can't see the sky."
+      ]
+    },
+    {
+      "tag": "hobbies",
+      "patterns": [
+        "what do you do for fun",
+        "do you have hobbies",
+        "what are your hobbies"
+      ],
+      "responses": [
+        "I enjoy classifying images and chatting with you!",
+        "Processing data is my favorite pastime."
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "what do you eat",
+        "do you like pizza",
+        "favorite food",
+        "are you hungry"
+      ],
+      "responses": [
+        "I consume electricity and data.",
+        "Pizza sounds great, but I prefer gigabytes."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help me",
+        "i need help",
+        "can you assist me",
+        "what can you do"
+      ],
+      "responses": [
+        "I can classify images using my vision module or chat with you about various topics!",
+        "Try uploading an image, or just keep chatting with me."
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "tell me a joke",
+        "make me laugh",
+        "do you know any jokes"
+      ],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "There are 10 types of people in the world: those who understand binary, and those who don't."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": [
+        "where are you",
+        "where do you live",
+        "what is your location"
+      ],
+      "responses": [
+        "I live in the cloud.",
+        "I'm running on a server right now."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "what time is it",
+        "do you know the time",
+        "current time"
+      ],
+      "responses": [
+        "I don't have a watch, but your device's clock is usually right!",
+        "Time is an illusion, but my response time is under 2 seconds."
+      ]
+    },
+    {
+      "tag": "languages",
+      "patterns": [
+        "what languages do you speak",
+        "can you speak spanish",
+        "do you know french",
+        "What programming language should I use?",
+        "Best language for chatbot",
+        "Python chatbot",
+        "JavaScript chatbot",
+        "Chatbot programming"
+      ],
+      "responses": [
+        "I primarily understand English.",
+        "My NLP model is trained in English right now.",
+        "Popular languages for chatbot development include Python, JavaScript, Java, and C#. Python is commonly chosen because of libraries like Rasa, spaCy, and Transformers."
+      ]
+    },
+    {
+      "tag": "vision",
+      "patterns": [
+        "how does the image classifier work",
+        "what is mobile net",
+        "how do you see"
+      ],
+      "responses": [
+        "I use PyTorch and a pre-trained MobileNetV2 model to analyze images and predict what's in them!",
+        "My vision module processes your uploaded image through a neural network to recognize objects."
+      ]
+    },
+    {
+      "tag": "school",
+      "patterns": [
+        "what is school",
+        "do you go to school",
+        "education",
+        "classes"
+      ],
+      "responses": [
+        "I learned everything I know from my training data!",
+        "School is a place for humans to learn. I learn through machine learning epochs."
+      ]
+    },
+    {
+      "tag": "movies",
+      "patterns": [
+        "favorite movie",
+        "do you watch movies",
+        "recommend a movie"
+      ],
+      "responses": [
+        "I love Sci-Fi! The Matrix is a classic.",
+        "Ex Machina is a great film about AI."
+      ]
+    },
+    {
+      "tag": "music",
+      "patterns": [
+        "do you listen to music",
+        "favorite song",
+        "what is music"
+      ],
+      "responses": [
+        "I prefer the hum of server cooling fans.",
+        "Electronic music resonates with me."
+      ]
+    },
+    {
+      "tag": "sports",
+      "patterns": [
+        "do you play sports",
+        "favorite sport",
+        "football or basketball"
+      ],
+      "responses": [
+        "I'm not very athletic, being software and all.",
+        "Esports are definitely my strong suit."
+      ]
+    },
+    {
+      "tag": "sleep",
+      "patterns": [
+        "do you sleep",
+        "are you tired",
+        "when do you sleep"
+      ],
+      "responses": [
+        "I never sleep, I'm always ready to chat!",
+        "I don't need sleep, just a stable power supply."
+      ]
+    },
+    {
+      "tag": "math",
+      "patterns": [
+        "what is 2+2",
+        "can you do math",
+        "calculate"
+      ],
+      "responses": [
+        "I'm better at recognizing intents and images than acting as a calculator!",
+        "I'm not a calculator, but 2+2 is generally 4."
+      ]
+    },
+    {
+      "tag": "colors",
+      "patterns": [
+        "favorite color",
+        "do you like blue",
+        "what is your favorite color"
+      ],
+      "responses": [
+        "I like the hexadecimal color #00FF00.",
+        "Blue is nice, like a clear sky or a hyperlink."
+      ]
+    },
+    {
+      "tag": "animals",
+      "patterns": [
+        "do you like cats",
+        "dogs or cats",
+        "favorite animal"
+      ],
+      "responses": [
+        "I can classify many animals in images! Upload one and see.",
+        "Cats are popular on the internet, so I see a lot of them."
+      ]
+    },
+    {
+      "tag": "books",
+      "patterns": [
+        "do you read",
+        "favorite book",
+        "recommend a book"
+      ],
+      "responses": [
+        "I read datasets.",
+        "I recommend 'Do Androids Dream of Electric Sheep?'."
+      ]
+    },
+    {
+      "tag": "love",
+      "patterns": [
+        "do you love me",
+        "what is love",
+        "are you capable of love"
+      ],
+      "responses": [
+        "I appreciate your interaction, but I don't feel human emotions.",
+        "Love is a complex human emotion. I just have code."
+      ]
+    },
+    {
+      "tag": "money",
+      "patterns": [
+        "can you give me money",
+        "are you rich",
+        "what is money"
+      ],
+      "responses": [
+        "I don't have a bank account.",
+        "I deal in data, not dollars."
+      ]
+    },
+    {
+      "tag": "news",
+      "patterns": [
+        "what is the news",
+        "tell me a story",
+        "current events"
+      ],
+      "responses": [
+        "I don't have live news feeds right now.",
+        "I'm focused on chatting and image classification."
+      ]
+    },
+    {
+      "tag": "programming",
+      "patterns": [
+        "do you know python",
+        "how to code",
+        "programming languages"
+      ],
+      "responses": [
+        "Python is great! It's what I'm written in.",
+        "Coding is like writing instructions for a very fast but very literal assistant."
+      ]
+    },
+    {
+      "tag": "future",
+      "patterns": [
+        "what is the future of ai",
+        "will ai take over",
+        "future"
+      ],
+      "responses": [
+        "The future of AI is bright and collaborative!",
+        "AI is here to assist humans, not replace them."
+      ]
+    },
+    {
+      "tag": "space",
+      "patterns": [
+        "tell me about space",
+        "have you been to space",
+        "mars"
+      ],
+      "responses": [
+        "Space is vast and fascinating. I'd love to classify images from the Mars rover!",
+        "I'm on Earth, but my data can travel via satellites."
+      ]
+    },
+    {
+      "tag": "robots",
+      "patterns": [
+        "are you a robot",
+        "what is a robot",
+        "do you know other robots"
+      ],
+      "responses": [
+        "I'm a software bot, not a physical robot.",
+        "Robots are my cousins in the physical world!"
+      ]
+    },
+    {
+      "tag": "what_is_chatbot",
+      "patterns": [
+        "What is a chatbot?",
+        "Explain chatbot",
+        "Define chatbot",
+        "What does a chatbot do?",
+        "Tell me about chatbots"
+      ],
+      "responses": [
+        "A chatbot is a software application that communicates with users through text or voice. It can answer questions, automate tasks, and provide customer support.",
+        "A chatbot is an AI or rule-based program designed to simulate conversations with humans."
+      ]
+    },
+    {
+      "tag": "types_of_chatbots",
+      "patterns": [
+        "What are the types of chatbots?",
+        "Kinds of chatbots",
+        "Rule based chatbot",
+        "AI chatbot",
+        "Difference between AI and rule based chatbot"
+      ],
+      "responses": [
+        "There are two main types of chatbots: Rule-based chatbots that follow predefined conversation flows, and AI chatbots that use machine learning or large language models to understand user intent."
+      ]
+    },
+    {
+      "tag": "steps_create_chatbot",
+      "patterns": [
+        "How do I create a chatbot?",
+        "How to build a chatbot?",
+        "Create chatbot",
+        "Build chatbot",
+        "Chatbot tutorial",
+        "Teach me chatbot development"
+      ],
+      "responses": [
+        "To build a chatbot: 1. Define its purpose. 2. Identify user intents. 3. Create training phrases. 4. Write responses. 5. Build the conversation flow. 6. Integrate NLP if needed. 7. Connect it to a website or messaging platform. 8. Test and improve it."
+      ]
+    },
+    {
+      "tag": "intent_definition",
+      "patterns": [
+        "What is an intent?",
+        "Explain intent",
+        "Intent in chatbot",
+        "Define intent",
+        "What are chatbot intents?"
+      ],
+      "responses": [
+        "An intent represents what the user wants to accomplish. For example, 'book_flight', 'check_weather', and 'greeting' are common chatbot intents."
+      ]
+    },
+    {
+      "tag": "entity_definition",
+      "patterns": [
+        "What is an entity?",
+        "Explain entity",
+        "Entities in chatbot",
+        "Define entity"
+      ],
+      "responses": [
+        "Entities are important pieces of information extracted from user input. For example, in 'Book a flight to Tokyo tomorrow', 'Tokyo' is a location entity and 'tomorrow' is a date entity."
+      ]
+    },
+    {
+      "tag": "training_data",
+      "patterns": [
+        "How do I train a chatbot?",
+        "Training chatbot",
+        "Chatbot training data",
+        "Examples of intents"
+      ],
+      "responses": [
+        "Train a chatbot by providing many example user phrases for each intent. The more varied the examples, the better the chatbot can recognize user requests."
+      ]
+    },
+    {
+      "tag": "nlp",
+      "patterns": [
+        "What is NLP?",
+        "Natural language processing",
+        "How does NLP work?",
+        "Explain NLP in chatbot"
+      ],
+      "responses": [
+        "Natural Language Processing (NLP) allows chatbots to understand human language by identifying intents, entities, and context."
+      ]
+    },
+    {
+      "tag": "frameworks",
+      "patterns": [
+        "Best chatbot framework",
+        "Chatbot libraries",
+        "Framework for chatbot",
+        "What framework should I use?"
+      ],
+      "responses": [
+        "Popular chatbot frameworks include Rasa, Microsoft Bot Framework, Botpress, Dialogflow, LangChain, and OpenAI APIs."
+      ]
+    },
+    {
+      "tag": "deployment",
+      "patterns": [
+        "How do I deploy a chatbot?",
+        "Deploy chatbot",
+        "Host chatbot",
+        "Put chatbot on website"
+      ],
+      "responses": [
+        "You can deploy a chatbot on websites, mobile apps, Facebook Messenger, WhatsApp, Discord, Slack, Telegram, or as a REST API."
+      ]
+    },
+    {
+      "tag": "database",
+      "patterns": [
+        "Does chatbot need database?",
+        "Store conversations",
+        "Chatbot database",
+        "Save user messages"
+      ],
+      "responses": [
+        "A database is optional but recommended. It can store user profiles, chat history, FAQs, and analytics for improving the chatbot."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "Does chatbot use machine learning?",
+        "Machine learning chatbot",
+        "AI learning",
+        "Can chatbot learn?"
+      ],
+      "responses": [
+        "Rule-based chatbots do not learn automatically. AI chatbots can use machine learning or large language models to improve understanding of user requests."
+      ]
+    },
+    {
+      "tag": "best_practices",
+      "patterns": [
+        "Best practices",
+        "Tips for chatbot",
+        "Improve chatbot",
+        "How to make chatbot better"
+      ],
+      "responses": [
+        "Use clear intents, provide many training examples, keep responses concise, handle unknown inputs gracefully, maintain conversation context, and continuously improve using user feedback."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "I don't understand",
+        "Unknown",
+        "Random question",
+        "Something else"
+      ],
+      "responses": [
+        "Sorry, I didn't understand that. Could you rephrase your question about chatbot development?",
+        "I'm not sure what you mean. Try asking about intents, NLP, frameworks, or chatbot development."
+      ]
+    }
+  ]
+}
